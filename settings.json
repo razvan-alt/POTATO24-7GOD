@@ -6,8 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "smp1-zCVT.aternos.me
+",
+    "port": 22735,
     "version": "",
     "try-creative": false
   },
@@ -70,7 +71,7 @@
   },
   "beds": {
     "pick-up-day": false,
-    "place-night": false
+    "place-night": true,
   },
   "discord": {
     "enabled": false,
